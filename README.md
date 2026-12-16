@@ -2,6 +2,10 @@
 
 Singapore developer and data pay, on one page. Monthly wages by role, where professional posts are open, and how that has moved since 2016.
 
+**Live site:** [ahkarhein0.github.io/sg-job-salary-dashboard](https://ahkarhein0.github.io/sg-job-salary-dashboard/)
+
+GitHub Actions builds `dashboard/` and publishes that static site on every push to `main`.
+
 ![Hero and pay-by-role chart. Software developer median is S$7,808.](docs/screenshots/overview.png)
 
 The figures are Ministry of Manpower survey statistics published on [data.gov.sg](https://data.gov.sg). This repository does not contain scraped job ads.
@@ -61,7 +65,7 @@ npm install
 npm run build
 ```
 
-`dashboard/dist` is the static site. Serve that folder with any static host.
+`dashboard/dist` is the static site. The published copy is [https://ahkarhein0.github.io/sg-job-salary-dashboard/](https://ahkarhein0.github.io/sg-job-salary-dashboard/). `.github/workflows/pages.yml` deploys it when `main` changes.
 
 ## Stack
 
